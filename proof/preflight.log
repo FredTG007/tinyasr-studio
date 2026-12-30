@@ -1,0 +1,18 @@
+== /tmp/blank.png
+[BLOCK] BLANK_SCREENSHOT: screenshot is near-uniform (stddev 0.00): page not rendered/WebGL blank
+    fix: Wait for a selector, use --virtual-time-budget, check console errors.
+exit=2
+== /workspace/tinyasr-studio/proof/desktop-studio.png
+exit=0
+== /workspace/tinyasr-studio/proof/transcript-loaded.png
+exit=0
+== /workspace/tinyasr-studio/proof/shorts-preview.png
+exit=0
+== /workspace/tinyasr-studio/proof/markdown-mode.png
+exit=0
+== /workspace/tinyasr-studio/proof/mobile-studio.png
+exit=0
+== /workspace/tinyasr-studio/proof/mobile-studio-full.png
+exit=0
+== /workspace/tinyasr-studio/proof/shorts-video.png
+exit=0

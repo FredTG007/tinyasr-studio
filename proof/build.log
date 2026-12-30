@@ -1,0 +1,14 @@
+
+> tinyasr-studio@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 2263 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.75 kB │ gzip:   0.43 kB
+dist/assets/index-DpwBmBJa.css   42.75 kB │ gzip:   8.15 kB
+dist/assets/index-BuXk0rBh.js   312.03 kB │ gzip: 100.50 kB
+
+✓ built in 269ms

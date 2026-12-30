@@ -1,0 +1,45 @@
+PASS cross-origin isolated — {"crossOriginIsolated":true,"sab":"function","cores":8}
+PASS engine booted (WASM + VAD + tinypar from GitHub Pages) — WASM4 threads·isolated·SIMD relaxed
+PASS privacy badge
+PASS English + German pinned first — ["en","de"]
+PASS all language codes offered — 94
+PASS language search — ["de"]
+PASS auto-detect is default
+PASS model download progress shown (MB / MB / %) — ↓ English, Russian, Ukrainian33.4 / 33.4 MB · 100%
+PASS real transcript produced — Welcome to Tiny ASR Studio. Everything you hear is transcribed right here in your browser using WebAssembly. Your audio never leaves your device and it costs nothing to run.
+PASS tinylid detected English — {"lang":"en","p":0.9686519503593445,"sure":true}
+PASS word timestamps
+PASS transcript segments rendered — 3
+PASS timestamp click seeks — 00:03.16 / 00:12.65
+PASS active segment highlighted
+PASS playback advances — {"before":"00:03.16 / 00:12.65","after":"00:04.06 / 00:12.65"}
+PASS search match count — 1 match
+PASS search highlighting
+PASS 9:16 caption overlay shows a cue — Everything you hear istranscribed right here in your
+PASS phone screen is 9:16 — {"w":300,"h":533.328125}
+PASS SRT export valid — 5 cues
+PASS VTT preview
+PASS Markdown export valid — ---
+title: "TinyASR Studio sample voice note"
+date: 2026-12-30
+language: "English (en)"
+duration: "00:12"
+model: "en-ru-uk.tzf · TinyASR WASM"
+speed: "25x realtime"
+engine: "TinyASR WebAssembly (on-device)"
+---
+
+# TinyASR Studio sample voice note
+
+**[00:00]** Welcome to Tiny ASR Studio. Everything you hear is transcribed right here in your browser using WebAssembly. Your audio never leaves your de
+PASS model packs cached — ["tinypar.tpar.gz","silero_vad.onnx.gz","tinylid.bin.gz","en-ru-uk.tzf.gz"]
+PASS cache manager lists entries
+PASS second run served from cache (fast) — {"first":2045,"second":1516}
+PASS mobile: no horizontal overflow — 0
+PASS video file (WebM) transcribed — Welcome to Tiny ASR Studio. Everything you hear is transcribed right here in your browser using WebAssembly. Your audio never leaves your device and it costs nothing to run.
+PASS dropped video renders behind captions — {"src":"blob:","readyState":4,"w":540,"h":960}
+PASS mic recording captures audio — Stop · Transcribe00:02
+PASS mic stop → transcribe pipeline completes — ok (fake device emits a tone, so the transcript may be empty)
+PASS no console errors — []
+PASS no page errors — []
+ALL 32 CHECKS PASSED

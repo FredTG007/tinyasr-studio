@@ -1,0 +1,9 @@
+
+ RUN  v5.1.2 /workspace/tinyasr-studio
+
+
+ Test Files  5 passed (5)
+      Tests  34 passed (34)
+   Start at  00:30:07
+   Duration  259ms (import 37%, tests 32%, transform 21%, worker 9%)
+
